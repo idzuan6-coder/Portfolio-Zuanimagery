@@ -9,7 +9,7 @@ A static, single-page website for Z Imagery's convocation (pre-convo and post-co
 - Hero with the Z Imagery logo and an auto-scrolling strip of featured photos
 - Portfolio of 334 photos (about 15 from each of the 23 shared albums) with filters: Pre-convo, Post-convo, Engagement, Wedding, and a full-screen viewer (arrow keys, swipe, Esc)
 - Services, how booking works, about, and a contact section
-- Enquiry form that writes the message for you and opens WhatsApp (+60 11-5357 2510) or email (kidzuan6@gmail.com)
+- Enquiry form that writes the message for you and opens WhatsApp (+60 11-5357 2510) or email (kidzuan6@gmail.com), plus links to Instagram (@zuanimagery)
 
 ## Files
 
@@ -41,7 +41,7 @@ GitHub Pages serves the site straight from the `main` branch, at https://idzuan6
 
 ## Common edits
 
-- **Contact details**: search `index.html` for `601153572510` and `kidzuan6@gmail.com`, and update `WA_NUMBER` and `EMAIL` at the top of `js/main.js`.
+- **Contact details**: search `index.html` for `601153572510`, `kidzuan6@gmail.com` and `zuanimagery`, and update `WA_NUMBER` and `EMAIL` at the top of `js/main.js`.
 - **Remove a photo**: delete its line from `js/photos.js` (you can also delete its two files in `images/`).
 - **Add a photo**: save a 640px-wide WebP in `images/grid/` and a larger one in `images/large/` with the same name, then add a line to `js/photos.js`: `["name", "postconvo", "UKM", 640, 960, 1200, 1800, "#8a7f6d"]` (name, category, place, grid width and height, large width and height, placeholder colour). Categories are `preconvo`, `postconvo`, `engagement` and `wedding`.
 - **Featured strip**: edit `window.ZI_HERO` at the bottom of `js/photos.js` (portrait photos work best).

@@ -1,6 +1,6 @@
 /* VOICE   occasion: calm, premium, minimal; the photographs do the talking
    IDEA    a navy linen photo album with white foil stamping: the logo is the cover, the pages are the photos
-   PICTURE a full-bleed filmstrip of portraits under the navy cover, then a masonry wall of 242 photos
+   PICTURE a full-bleed filmstrip of portraits under the navy cover, then a masonry wall of 334 photos
    COLOUR  logo navy #11234B and white lead; a deeper navy for the footer; a cool mist grey for quiet bands; the logo's black hairline
    TYPE    Archivo Narrow uppercase for headings (it matches the IMAGERY lettering) + Archivo for text
    LAYOUT  laptop: logo left, headline right, filmstrip across the bottom of the first screen; phone: logo, headline, buttons, filmstrip */
@@ -112,6 +112,8 @@ p{margin:0}
 .tile:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 .more-row{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:36px}
 .count{font-size:14px;color:var(--muted)}
+.ig-more{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:500;color:var(--navy);text-decoration:none}
+.ig-more:hover{text-decoration:underline;text-underline-offset:4px}
 
 /* services */
 .services{background:var(--mist)}
@@ -173,7 +175,7 @@ p{margin:0}
 .ftr-row{display:flex;flex-wrap:wrap;align-items:center;gap:18px 36px}
 .ftr .logo{height:54px}
 .ftr-row p:nth-child(2){flex:1 1 260px}
-.ftr-links{display:flex;gap:20px}
+.ftr-links{display:flex;flex-wrap:wrap;gap:8px 20px}
 .ftr-links a{text-decoration:none;color:var(--white)}
 .ftr-links a:hover{text-decoration:underline;text-underline-offset:4px}
 
