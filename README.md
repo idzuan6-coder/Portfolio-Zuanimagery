@@ -2,6 +2,8 @@
 
 A static, single-page website for Z Imagery's convocation (pre-convo and post-convo), engagement and wedding photography. No build step and no backend: plain HTML, CSS and JavaScript.
 
+**Live site:** https://idzuan6-coder.github.io/Portfolio-Zuanimagery/
+
 ## What's on the page
 
 - Hero with the Z Imagery logo and an auto-scrolling strip of featured photos
@@ -29,13 +31,13 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000.
 
-## Publish with GitHub Pages
+## Publishing (GitHub Pages, free)
 
-1. Merge this branch into `main`.
-2. In the repository on GitHub, open Settings, then Pages.
-3. Under "Build and deployment", choose "Deploy from a branch", pick `main` and `/ (root)`, and save.
+GitHub Pages serves the site straight from the `main` branch, at https://idzuan6-coder.github.io/Portfolio-Zuanimagery/.
 
-The site will be live at `https://<your-username>.github.io/Portfolio-Zuanimagery/` after a minute or two. A custom domain can be added on the same page.
+- **Switch it on (once):** in the repository on GitHub, open Settings, then Pages. Under "Build and deployment", set Source to "Deploy from a branch", choose `main` and `/ (root)`, and save. The site goes live a minute or two later.
+- **Update it:** push changes to `main`. GitHub republishes the site by itself, usually within a couple of minutes.
+- **Your own domain (optional):** add it under "Custom domain" on the same Settings page. Then change the address in the `canonical`, `og:url` and `og:image` tags and in the JSON-LD block near the top of `index.html`, so link previews keep working.
 
 ## Common edits
 
