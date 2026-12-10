@@ -7,7 +7,7 @@ A static, single-page website for Z Imagery's convocation (pre-convo and post-co
 ## What's on the page
 
 - Hero with the Z Imagery logo and an auto-scrolling strip of featured photos
-- Portfolio of 242 photos (about 10 from each of the 24 shared albums) with filters: Pre-convo, Post-convo, Engagement, Wedding, and a full-screen viewer (arrow keys, swipe, Esc)
+- Portfolio of 232 photos (about 10 from each of the 23 shared albums) with filters: Pre-convo, Post-convo, Engagement, Wedding, and a full-screen viewer (arrow keys, swipe, Esc)
 - Services, how booking works, about, and a contact section
 - Enquiry form that writes the message for you and opens WhatsApp (+60 11-5357 2510) or email (kidzuan6@gmail.com)
 
